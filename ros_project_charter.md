@@ -36,7 +36,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of the Project Leader;
 
-   1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each PMC Member;
+   1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each PMC Member, indicating which PMC Members are dormant;
 
    1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each Committer who is not also a PMC Member;
 
@@ -216,20 +216,24 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
    For the purposes of this ARTICLE, a PMC Member participates in a formal decision by casting a vote, including a vote to abstain, or, for a decision taken by consensus under ARTICLE 4.12.1, by being present at the meeting in which it is taken.
    Participation shall be determined from the minutes of decisions kept in accordance with ARTICLE 4.14.
    A PMC Member shall be considered inactive if, for a period of six (6) consecutive calendar months, they have not participated in at least one-half (1/2) of the formal decisions taken by the Project Management Committee in that period, or, where no formal decision was taken in that period, they have not attended any meeting of the Project Management Committee or made any contribution (including commits, code reviews, and issue triage) to a repository of the Project.
+   A PMC Member shall also be considered inactive if, for a period of six (6) consecutive calendar months, every vote they cast was a vote to abstain, and they have not attended any meeting of the Project Management Committee or made any contribution to a repository of the Project.
+   The Project Leader shall review the participation of all PMC Members at least once every three (3) calendar months and report the result to the Project Management Committee.
    The following process applies to an inactive PMC Member.
 
    1. The Project Leader, or, where the PMC Member concerned is the Project Leader, the Chair of the TGC, shall send a written warning to the PMC Member stating that they are inactive, and that to retain their status they must, within thirty (30) days of the warning, participate in every formal decision whose voting period falls within those thirty (30) days, or, if no such formal decision is taken, attend a meeting of the Project Management Committee.
 
    1. If the PMC Member does not take such action within that period, the Project Management Committee may, by formal decision, declare the PMC Member dormant from a stated start date.
 
-   1. While dormant, the PMC Member shall have all access rights to the repositories of the Project and the Project Support Infrastructure removed, shall not vote, and shall not be counted as a PMC Constituent for the purposes of quorum or of calculating any majority under ARTICLE 4.
+   1. While dormant, the PMC Member shall have all access rights to the repositories of the Project and the Project Support Infrastructure removed, and they shall not vote nor be counted as a PMC Constituent for the purposes of quorum or of calculating any majority under ARTICLE 4.
 
    1. A dormant PMC Member may revive their status by notifying the Project Leader in writing within three (3) calendar months of the start of dormancy.
       Upon such notice, their access rights and voting rights shall be restored automatically, without a decision of the Project Management Committee.
       A PMC Member may revive their status in this way at most once in any period of twelve (12) calendar months.
       If a PMC Member is declared dormant again within twelve (12) calendar months of reviving their status, they may not revive it again under this ARTICLE.
 
-   1. If the dormant PMC Member does not or may not revive their status within that period, the Project Management Committee shall take a formal decision to remove them as a PMC Member.
+   1. When a PMC Member takes the action required by a warning, or revives their status, the period of six (6) consecutive calendar months used to determine inactivity shall start again from that date.
+
+   1. If the dormant PMC Member does not or may not revive their status within three (3) calendar months of the start of dormancy, the Project Management Committee shall take a formal decision to remove them as a PMC Member.
       The removal shall take effect upon approval by the TGC, as required by the P&P.
       Upon removal, the person shall also cease to be a Committer of the Project.
 
