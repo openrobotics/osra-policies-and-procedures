@@ -36,7 +36,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of the Project Leader;
 
-   1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each PMC Member;
+   1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each PMC Member, indicating which PMC Members are dormant;
 
    1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each Committer who is not also a PMC Member;
 
@@ -126,7 +126,11 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. altering a end-of-life date for a release of the Project;
 
-   1. confirming a PMC Member for the position of ROS Boss; and
+   1. confirming a PMC Member for the position of ROS Boss;
+
+   1. declaring a PMC Member dormant, in accordance with ARTICLE 6.6;
+
+   1. removing a PMC Member, in accordance with ARTICLE 6.6 or ARTICLE 6.7; and
 
    1. recommending a course of action to the TGC.
 
@@ -198,6 +202,63 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
 1. PMC Members shall bear their own costs and expenses for their participation in Project activities, meetings, travel, employee compensation, and incidental expenses.
 
+1. A PMC Member may resign their status as PMC Member at any time by notifying the Project Leader in writing (including by e-mail).
+   No decision of the Project Management Committee is required.
+
+   1. The resignation shall take effect on the date of the notice, or on a later date specified in the notice.
+
+   1. In the notice, the PMC Member may state whether they wish to remain a Committer of the Project.
+      If they do not so state, they shall also cease to be a Committer.
+
+   1. The Project Leader shall inform the Project Management Committee and the TGC of the resignation.
+
+1. PMC Members are expected to participate in every formal decision of the Project Management Committee.
+   For the purposes of this ARTICLE, a PMC Member participates in a formal decision by casting a vote, including a vote to abstain, or, for a decision taken by consensus under ARTICLE 4.12.1, by being present at the meeting in which it is taken.
+   Participation shall be determined from the minutes of decisions kept in accordance with ARTICLE 4.14.
+   A PMC Member shall be considered inactive if, for a period of six (6) consecutive calendar months, they have not participated in at least one-half (1/2) of the formal decisions taken by the Project Management Committee in that period, or, where no formal decision was taken in that period, they have not attended any meeting of the Project Management Committee or made any contribution (including commits, code reviews, and issue triage) to a repository of the Project.
+   A PMC Member shall also be considered inactive if, for a period of six (6) consecutive calendar months, every vote they cast was a vote to abstain, and they have not attended any meeting of the Project Management Committee or made any contribution to a repository of the Project.
+   The Project Leader shall review the participation of all PMC Members at least once every three (3) calendar months and report the result to the Project Management Committee.
+   The following process applies to an inactive PMC Member.
+
+   1. The Project Leader, or, where the PMC Member concerned is the Project Leader, the Chair of the TGC, shall send a written warning to the PMC Member stating that they are inactive, and that to retain their status they must, within thirty (30) days of the warning, participate in every formal decision whose voting period falls within those thirty (30) days, or, if no such formal decision is taken, attend a meeting of the Project Management Committee.
+
+   1. If the PMC Member does not take such action within that period, the Project Management Committee may, by formal decision, declare the PMC Member dormant from a stated start date.
+
+   1. While dormant, the PMC Member shall have all access rights to the repositories of the Project and the Project Support Infrastructure removed, and they shall not vote nor be counted as a PMC Constituent for the purposes of quorum or of calculating any majority under ARTICLE 4.
+
+   1. A dormant PMC Member may revive their status by notifying the Project Leader in writing within three (3) calendar months of the start of dormancy.
+      Upon such notice, their access rights and voting rights shall be restored automatically, without a decision of the Project Management Committee.
+      A PMC Member may revive their status in this way at most once in any period of twelve (12) calendar months.
+      If a PMC Member is declared dormant again within twelve (12) calendar months of reviving their status, they may not revive it again under this ARTICLE.
+
+   1. When a PMC Member takes the action required by a warning, or revives their status, the period of six (6) consecutive calendar months used to determine inactivity shall start again from that date.
+
+   1. If the dormant PMC Member does not or may not revive their status within three (3) calendar months of the start of dormancy, the Project Management Committee shall take a formal decision to remove them as a PMC Member.
+      The removal shall take effect upon approval by the TGC, as required by the P&P.
+      Upon removal, the person shall also cease to be a Committer of the Project.
+
+1. The Project Management Committee may remove a PMC Member for cause, including but not limited to violation of the Code of Conduct of the Project, the P&P, or the policies of the Project, or misuse of the access rights granted to them.
+   The following process applies.
+
+   1. Any PMC Constituent may propose the removal to the Project Leader, or, where the PMC Member subject to the proposal is the Project Leader, to the Chair of the TGC.
+
+   1. The PMC Member subject to the proposal shall be given written notice of the proposal and the grounds for it at the same time as the notice of meeting required by ARTICLE 4.11, and shall be given the opportunity to respond in writing and at the meeting.
+
+   1. The PMC Member subject to the proposal shall not vote on the decision, and shall not be counted as a PMC Constituent for the purposes of quorum or of calculating any majority for that decision.
+
+   1. The removal shall take effect upon approval by the TGC, as required by the P&P.
+
+   1. Where the Project Leader, or the Chair of the TGC, considers there to be an immediate risk to the Project, they may suspend the access rights of the PMC Member pending the decision.
+      The suspension shall lapse if the Project Management Committee has not taken a formal decision on the removal within thirty (30) days of the suspension, or if the TGC does not approve the removal.
+
+1. Upon a person ceasing to be a PMC Member for any reason:
+
+   1. all access rights granted to them as a PMC Member shall be removed, except those they retain as a Committer, if any;
+
+   1. they shall be listed as a past PMC Member in accordance with ARTICLE 2.3; and
+
+   1. they may again achieve the status of PMC Member through the process in ARTICLE 6.1.
+
 ### ARTICLE 7. Committer
 
 1. Committers shall be given necessary access rights to the repositories of the Project to which they are to be granted access to perform the duties expected of them.
@@ -259,7 +320,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. if the PMC makes a formal decision to remove the ROS Boss from their position; or
 
-   1. If the ROS Boss loses their position as PMC Member and/or Committer in the Project, for any reason.
+   1. If the ROS Boss is declared dormant in accordance with ARTICLE 6.6, or loses their position as PMC Member and/or Committer in the Project, for any reason.
 
 ### ARTICLE 9. Working Groups
 
