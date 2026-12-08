@@ -14,8 +14,9 @@ The Chair of the Working Group shall be [Emerson Knapp](mailto:emerson.b.knapp@g
 ### Purpose
 
 The Working Group is formed to design, plan, and build tools that help developers reason about their ROS application - a “node graph” (as in graph theory, not plotting) connected by messaging interfaces - as a whole.
-Those themes include:
-- declarative interfaces, such as generate_parameter_library and nodl;
+The primary focus of the Working Group is [NoDL](https://github.com/ros-tooling/nodl), the Node Description Language, which declares a node's interfaces so that tools can generate code for them and reason about the graph before it runs.
+The Working Group also pursues other themes within its purpose, including:
+- other declarative interfaces, such as generate_parameter_library;
 - runtime graph and health monitoring;
 - launching; and
 - topic statistics.
@@ -25,6 +26,7 @@ Those themes include:
 
 The Working Group shall perform the following tasks.
 
+1. Develop NoDL and drive its adoption across ROS packages and tools.
 1. Identify usability improvements and new features needed in projects under the charter scope.
 1. Build new tools where none exist to meet the determined needs.
 
@@ -38,7 +40,7 @@ The Working Group shall, upon completion of its tasks and as appropriate while p
 
 ### Completion date
 
-The Working Group's Charter expires on the 3rd of November, 2026.
+The Working Group's Charter expires on the 3rd of November, 2027.
 The Working Group shall be automatically dissolved on that date, unless its Charter is explicitly renewed by the ROS PMC.
 
 
