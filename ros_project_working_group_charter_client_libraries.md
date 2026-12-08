@@ -8,7 +8,7 @@ The names of the Working Group shall be "ROS Working Group on Client Libraries",
 
 ### Chair
 
-The Chair of the Working Group shall be [Alberto Soragna](mailto:alberto.soragna@gmail.com).
+The Chair of the Working Group shall be [Skyler Medeiros](mailto:skye.galaxy@proton.me).
 
 ### Purpose
 
@@ -36,7 +36,7 @@ The Working Group shall, upon completion of its tasks and as appropriate while p
 
 ### Completion date
 
-The Working Group's Charter expires on the 4th September 2027.
+The Working Group's Charter expires on the 4th of November 2027.
 The Working Group shall be automatically dissolved on that date, unless its Charter is explicitly renewed by the ROS PMC.
 
 ### Meetings
