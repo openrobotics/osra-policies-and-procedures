@@ -130,6 +130,8 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. declaring a PMC Member dormant, in accordance with ARTICLE 6.6;
 
+   1. declaring a Committer dormant, in accordance with ARTICLE 7.11;
+
    1. removing a PMC Member, in accordance with ARTICLE 6.6, ARTICLE 6.7 or ARTICLE 6.8; and
 
    1. recommending a course of action to the TGC.
@@ -309,6 +311,20 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
 1. Committers shall bear their own costs and expenses for their participation in Project activities, meetings, travel, employee compensation, and incidental expenses.
 
+1. A Committer who is not also a PMC Member shall be considered inactive if, for a period of twelve (12) consecutive calendar months, they have not made any contribution (including commits, code reviews, and issue triage) to a repository of the Project.
+   The following process applies to an inactive Committer.
+
+   1. The Project Leader shall send a written warning to the Committer stating that they are inactive, and that to retain their status they must make a contribution to a repository of the Project within thirty (30) days of the warning.
+
+   1. If the Committer does not do so within that period, the Project Management Committee may, by formal decision, declare the Committer dormant from a stated start date.
+
+   1. While dormant, the Committer shall have all access rights to the repositories of the Project and the Project Support Infrastructure removed.
+
+   1. A dormant Committer may revive their status by notifying the Project Leader in writing within three (3) calendar months of the start of dormancy, upon which their access rights shall be restored.
+
+   1. If the dormant Committer does not revive their status within that period, they shall cease to be a Committer.
+      They may again achieve the status of Committer through the process in ARTICLE 7.8.
+
 ### ARTICLE 8. ROS Bosses
 
 1. A ROS Boss is responsible for one (1) ROS release.
@@ -334,7 +350,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. if the PMC makes a formal decision to remove the ROS Boss from their position; or
 
-   1. If the ROS Boss becomes dormant in accordance with ARTICLE 6.6 or ARTICLE 6.8, or loses their position as PMC Member and/or Committer in the Project, for any reason.
+   1. If the ROS Boss becomes dormant in accordance with ARTICLE 6.6, ARTICLE 6.8 or ARTICLE 7.11, or loses their position as PMC Member and/or Committer in the Project, for any reason.
 
 ### ARTICLE 9. Working Groups
 
