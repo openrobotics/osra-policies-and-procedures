@@ -130,7 +130,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. declaring a PMC Member dormant, in accordance with ARTICLE 6.6;
 
-   1. removing a PMC Member, in accordance with ARTICLE 6.6 or ARTICLE 6.7; and
+   1. removing a PMC Member, in accordance with ARTICLE 6.6, ARTICLE 6.7 or ARTICLE 6.8; and
 
    1. recommending a course of action to the TGC.
 
@@ -251,6 +251,20 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
    1. Where the Project Leader, or the Chair of the TGC, considers there to be an immediate risk to the Project, they may suspend the access rights of the PMC Member pending the decision.
       The suspension shall lapse if the Project Management Committee has not taken a formal decision on the removal within thirty (30) days of the suspension, or if the TGC does not approve the removal.
 
+1. A PMC Member may request to become dormant by notifying the Project Leader in writing (including by e-mail), stating the start date and an end date not more than twelve (12) calendar months later.
+   No warning or decision of the Project Management Committee is required.
+
+   1. ARTICLE 6.6.3 shall apply while the PMC Member is dormant.
+
+   1. The PMC Member may revive their status by notifying the Project Leader in writing at any time up to the end date, upon which their access rights and voting rights shall be restored automatically.
+      The time limits on revival in ARTICLE 6.6 shall not apply.
+
+   1. If the PMC Member does not revive their status by the end date, the Project Management Committee shall take a formal decision to remove them as a PMC Member.
+      The removal shall take effect upon approval by the TGC, as required by the P&P.
+      Upon removal, the person shall also cease to be a Committer of the Project.
+
+   1. The Project Leader shall inform the Project Management Committee and the TGC of the dormancy.
+
 1. Upon a person ceasing to be a PMC Member for any reason:
 
    1. all access rights granted to them as a PMC Member shall be removed, except those they retain as a Committer, if any;
@@ -320,7 +334,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. if the PMC makes a formal decision to remove the ROS Boss from their position; or
 
-   1. If the ROS Boss is declared dormant in accordance with ARTICLE 6.6, or loses their position as PMC Member and/or Committer in the Project, for any reason.
+   1. If the ROS Boss becomes dormant in accordance with ARTICLE 6.6 or ARTICLE 6.8, or loses their position as PMC Member and/or Committer in the Project, for any reason.
 
 ### ARTICLE 9. Working Groups
 
