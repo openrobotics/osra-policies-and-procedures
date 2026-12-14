@@ -322,7 +322,9 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. A dormant Committer may revive their status by notifying the Project Leader in writing within three (3) calendar months of the start of dormancy, upon which their access rights shall be restored.
 
-   1. If the dormant Committer does not revive their status within that period, they shall cease to be a Committer.
+   1. When a Committer revives their status, the period of twelve (12) consecutive calendar months used to determine inactivity shall start again from that date.
+
+   1. If the dormant Committer does not revive their status within three (3) calendar months of the start of dormancy, they shall cease to be a Committer.
       They may again achieve the status of Committer through the process in ARTICLE 7.8.
 
 ### ARTICLE 8. ROS Bosses
