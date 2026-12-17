@@ -36,9 +36,9 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of the Project Leader;
 
-   1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each PMC Member, indicating which PMC Members are dormant;
+   1. the name, affiliation, username at utilised repository services, dormancy status, and optionally the primary time zone of each PMC Member;
 
-   1. the name, affiliation, username at utilised repository services, and optionally the primary time zone of each Committer who is not also a PMC Member;
+   1. the name, affiliation, username at utilised repository services, dormancy status, and optionally the primary time zone of each Committer who is not also a PMC Member;
 
    1. the name, and optionally username at utilised repository services, of past Project Leaders and their affiliation at the time of holding that status; and
 
@@ -226,7 +226,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. If the PMC Member does not take such action within that period, the Project Management Committee may, by formal decision, declare the PMC Member dormant from a stated start date.
 
-   1. While dormant, the PMC Member shall have all access rights to the repositories of the Project and the Project Support Infrastructure removed, and they shall not vote nor be counted as a PMC Constituent for the purposes of quorum or of calculating any majority under ARTICLE 4.
+   1. While dormant, the PMC Member shall have all access rights to the repositories of the Project and the Project Support Infrastructure removed, and they shall not vote nor be counted as a PMC Member for the purposes of quorum or of calculating any majority under ARTICLE 4.
 
    1. A dormant PMC Member may revive their status by notifying the Project Leader in writing within three (3) calendar months of the start of dormancy.
       Upon such notice, their access rights and voting rights shall be restored automatically, without a decision of the Project Management Committee.
@@ -242,11 +242,11 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 1. The Project Management Committee may remove a PMC Member for cause, including but not limited to violation of the Code of Conduct of the Project, the P&P, or the policies of the Project, or misuse of the access rights granted to them.
    The following process applies.
 
-   1. Any PMC Constituent may propose the removal to the Project Leader, or, where the PMC Member subject to the proposal is the Project Leader, to the Chair of the TGC.
+   1. Any PMC Member may propose the removal to the Project Leader, or, where the PMC Member subject to the proposal is the Project Leader, to the Chair of the TGC.
 
    1. The PMC Member subject to the proposal shall be given written notice of the proposal and the grounds for it at the same time as the notice of meeting required by ARTICLE 4.11, and shall be given the opportunity to respond in writing and at the meeting.
 
-   1. The PMC Member subject to the proposal shall not vote on the decision, and shall not be counted as a PMC Constituent for the purposes of quorum or of calculating any majority for that decision.
+   1. The PMC Member subject to the proposal shall not vote on the decision, and shall not be counted as a PMC Member for the purposes of quorum or of calculating any majority for that decision.
 
    1. The removal shall take effect upon approval by the TGC, as required by the P&P.
 
@@ -311,7 +311,7 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
 1. Committers shall bear their own costs and expenses for their participation in Project activities, meetings, travel, employee compensation, and incidental expenses.
 
-1. A Committer who is not also a PMC Member shall be considered inactive if, for a period of twelve (12) consecutive calendar months, they have not made any contribution (including commits, code reviews, and issue triage) to a repository of the Project.
+1. A Committer who is not also a PMC Member shall be considered inactive if, for a period of six (6) consecutive calendar months, they have not made any contribution (including commits, code reviews, and issue triage) to a repository of the Project.
    The following process applies to an inactive Committer.
 
    1. The Project Leader shall send a written warning to the Committer stating that they are inactive, and that to retain their status they must make a contribution to a repository of the Project within thirty (30) days of the warning.
@@ -322,9 +322,9 @@ All definitions provided in the Charter of the Open Source Robotics Alliance als
 
    1. A dormant Committer may revive their status by notifying the Project Leader in writing within three (3) calendar months of the start of dormancy, upon which their access rights shall be restored.
 
-   1. When a Committer revives their status, the period of twelve (12) consecutive calendar months used to determine inactivity shall start again from that date.
+   1. When a Committer revives their status, the period of six (6) consecutive calendar months used to determine inactivity shall start again from that date.
 
-   1. If the dormant Committer does not revive their status within three (3) calendar months of the start of dormancy, they shall cease to be a Committer.
+   1. If the dormant Committer does not revive their status within three (3) calendar months of the start of dormancy, they shall automatically cease to be a Committer.
       They may again achieve the status of Committer through the process in ARTICLE 7.8.
 
 ### ARTICLE 8. ROS Bosses
